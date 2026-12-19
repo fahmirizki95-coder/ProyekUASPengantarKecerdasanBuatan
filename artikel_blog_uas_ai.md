@@ -1,9 +1,8 @@
 # Mengoptimalkan Promosi Digital UMKM Kuliner Lokal dengan AI Generatif: Studi Eksperimen Prompt Engineering untuk Copywriting dan Visual Produk
 
 *Tugas Proyek UAS Pengantar Kecerdasan Buatan — Tema: AI untuk Menyelesaikan Masalah di Sekitar Kita*  
-*Penulis: Fahmi Rizki Ananda | NIM: 261011700226*
+*Dosen Pengampu: IKHWAN FAUZI S.Kom., M.Kom.* - *Penulis: Fahmi Rizki Ananda | NIM: 261011700226*
 
-*Dosen Pengampu: IKHWAN FAUZI S.Kom., M.Kom.* _
 
 ---
 
