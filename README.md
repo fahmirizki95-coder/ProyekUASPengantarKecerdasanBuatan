@@ -7,6 +7,6 @@
 
 ## Tautan Artikel Blog Publik
 Baca artikel lengkapnya di sini:  
-👉 `https://<username-github-anda>.github.io/proyek-uas-ai/`
+👉 `https://<fahmirizki95-coder>.github.io/proyek-uas-ai/`
 
-*(Ganti `<username-github-anda>` dengan username GitHub Anda sendiri).*
+*(Ganti `<fahmirizki95-coder>` dengan username GitHub Anda sendiri).*
