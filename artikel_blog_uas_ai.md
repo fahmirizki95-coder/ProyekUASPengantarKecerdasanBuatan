@@ -3,6 +3,8 @@
 *Tugas Proyek UAS Pengantar Kecerdasan Buatan — Tema: AI untuk Menyelesaikan Masalah di Sekitar Kita*  
 *Penulis: Fahmi Rizki Ananda | NIM: 261011700226*
 
+*Dosen Pengampu: IKHWAN FAUZI S.Kom., M.Kom.* _
+
 ---
 
 ## 1. Pendahuluan: Masalah Nyata UMKM Kuliner di Sekitar Kita
