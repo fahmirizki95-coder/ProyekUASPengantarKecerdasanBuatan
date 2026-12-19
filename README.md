@@ -4,6 +4,7 @@
 **Tema:** AI untuk Menyelesaikan Masalah di Sekitar Kita  
 **Nama:** Fahmi Rizki Ananda  
 **NIM:** 261011700226  
+**DOSEN PENGAMPU:** IKHWAN FAUZI S.Kom., M.Kom.
 
 ## Tautan Artikel Blog Publik
 Baca artikel lengkapnya di sini:  
